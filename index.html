@@ -1,0 +1,832 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#0A0A0A">
+<meta name="description" content="龚攀 Ellen · 媒介策划 / 公关传播 / 运营 · 十年汽车营销经验 · 个人简历">
+<meta property="og:title" content="龚攀 Ellen · 个人简历 | Media Planner">
+<meta property="og:description" content="媒介策划人，深耕汽车营销十年。服务过奥迪、沃尔沃、领克、Jeep、玛莎拉蒂等品牌；抖音内容运营累计获赞 13万+。">
+<meta property="og:type" content="profile">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23B4F213'/%3E%3Ctext x='16' y='21' font-family='Arial' font-size='12' font-weight='800' text-anchor='middle' fill='%230A0A0A'%3EGP%3C/text%3E%3C/svg%3E">
+<title>龚攀 Ellen · 个人简历 | Media Planner</title>
+<style>
+  /* ===== Design Tokens（配色提取自 plastic.audio/clips）===== */
+  :root {
+    --bg: #0A0A0A;
+    --surface: #191919;
+    --surface-2: #141414;
+    --border: #2A2A2A;
+    --text: #F2F2EF;
+    --text-2: #A3A3A3;
+    --text-3: #6E6E6E;
+    --accent: #B4F213;
+    --accent-ink: #0A0A0A;
+    --radius-lg: 16px;
+    --radius-md: 12px;
+    --radius-pill: 100px;
+    --font: "Helvetica Neue", Helvetica, Arial, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+    --mono: "SF Mono", "JetBrains Mono", Consolas, monospace;
+    --maxw: 1160px;
+    --nav-h: 76px;
+  }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  html { scroll-behavior: smooth; scroll-padding-top: calc(var(--nav-h) + 24px); }
+  body {
+    background: var(--bg);
+    color: var(--text);
+    font-family: var(--font);
+    font-size: 16px;
+    line-height: 1.6;
+    -webkit-font-smoothing: antialiased;
+    overflow-x: hidden;
+  }
+  ::selection { background: var(--accent); color: var(--accent-ink); }
+  a { color: inherit; text-decoration: none; }
+  .skip-link { position: absolute; left: -9999px; top: 0; background: var(--accent); color: var(--accent-ink); padding: 10px 20px; z-index: 999; border-radius: 0 0 8px 0; }
+  .skip-link:focus { left: 0; }
+
+  .wrap { max-width: var(--maxw); margin: 0 auto; padding: 0 24px; }
+
+  /* ===== NAV ===== */
+  .nav-wrap {
+    position: fixed; top: 18px; left: 0; right: 0; z-index: 100;
+    display: flex; justify-content: center; pointer-events: none;
+  }
+  .nav {
+    pointer-events: auto;
+    display: flex; align-items: center; gap: 4px;
+    background: rgba(25,25,25,.88);
+    backdrop-filter: blur(16px); -webkit-backdrop-filter: blur(16px);
+    border: 1px solid var(--border);
+    border-radius: var(--radius-pill);
+    padding: 6px;
+    transition: transform .3s ease;
+  }
+  .nav-logo {
+    display: flex; align-items: center; gap: 10px;
+    padding: 10px 18px 10px 12px; border-radius: var(--radius-pill);
+  }
+  .nav-logo .dot {
+    width: 22px; height: 22px; border-radius: 6px;
+    background: var(--accent); display: grid; place-items: center;
+    font-weight: 800; font-size: 10px; color: var(--accent-ink);
+    letter-spacing: -.5px;
+  }
+  .nav-logo .name { font-weight: 700; font-size: 14px; letter-spacing: 1px; }
+  .nav-logo .dash { color: var(--text-3); font-weight: 400; }
+  .nav-links { display: flex; gap: 2px; }
+  .nav-links a {
+    font-size: 13.5px; color: var(--text-2);
+    padding: 10px 16px; border-radius: var(--radius-pill);
+    transition: color .2s, background .2s;
+  }
+  .nav-links a:hover { color: var(--text); background: rgba(255,255,255,.06); }
+  .nav-links a.active { color: var(--accent-ink); background: var(--accent); font-weight: 600; }
+  .nav-cta {
+    margin-left: 6px;
+    background: var(--accent); color: var(--accent-ink);
+    font-weight: 700; font-size: 13.5px;
+    padding: 10px 20px; border-radius: var(--radius-pill);
+    transition: transform .2s, filter .2s;
+  }
+  .nav-cta:hover { filter: brightness(1.08); transform: translateY(-1px); }
+
+  /* ===== HERO ===== */
+  .hero { padding: calc(var(--nav-h) + 110px) 0 40px; text-align: center; }
+  .hero-tag {
+    display: inline-flex; align-items: center; gap: 10px;
+    font-family: var(--mono); font-size: 12px; letter-spacing: 3px;
+    color: var(--accent); text-transform: uppercase;
+    margin-bottom: 28px;
+  }
+  .hero-tag::before, .hero-tag::after {
+    content: ""; width: 32px; height: 1px; background: var(--accent); opacity: .5;
+  }
+  .hero h1 {
+    font-size: clamp(44px, 7.2vw, 84px);
+    font-weight: 600; line-height: 1.08; letter-spacing: -.02em;
+    margin-bottom: 32px;
+  }
+  .hero h1 .accent { color: var(--accent); }
+  .hero-sub {
+    max-width: 600px; margin: 0 auto 36px;
+    color: var(--text-2); font-size: 16px; line-height: 1.7;
+  }
+  .hero-btns { display: flex; justify-content: center; gap: 14px; flex-wrap: wrap; margin-bottom: 28px; }
+  .btn {
+    display: inline-flex; align-items: center; gap: 8px;
+    padding: 15px 38px; border-radius: var(--radius-pill);
+    font-size: 15px; font-weight: 700;
+    transition: transform .2s, filter .2s, background .2s;
+    cursor: pointer; border: none;
+  }
+  .btn-primary { background: var(--accent); color: var(--accent-ink); }
+  .btn-primary:hover { filter: brightness(1.08); transform: translateY(-2px); }
+  .btn-ghost { background: var(--surface); color: var(--text); }
+  .btn-ghost:hover { background: #232323; transform: translateY(-2px); }
+  .hero-fine {
+    font-size: 12px; color: var(--text-3); line-height: 1.9;
+  }
+  .hero-fine b { color: var(--text-2); font-weight: 500; }
+
+  /* ===== HERO CONSOLE（模拟参考站的产品截图面板）===== */
+  .console {
+    max-width: 1060px; margin: 56px auto 0;
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius-lg);
+    overflow: hidden;
+  }
+  .console-bar {
+    display: flex; align-items: center; justify-content: space-between;
+    padding: 14px 20px;
+    border-bottom: 1px solid var(--border);
+  }
+  .console-dots { display: flex; gap: 8px; }
+  .console-dots span { width: 11px; height: 11px; border-radius: 50%; background: #333; }
+  .console-dots span:first-child { background: var(--accent); }
+  .console-tabs { display: flex; gap: 4px; background: #0F0F0F; border-radius: var(--radius-pill); padding: 4px; }
+  .console-tabs span { font-size: 12px; color: var(--text-3); padding: 6px 16px; border-radius: var(--radius-pill); }
+  .console-tabs span.on { background: #2A2A2A; color: var(--text); }
+  .console-body {
+    display: grid; grid-template-columns: 300px 1fr; gap: 0;
+  }
+  .console-side {
+    padding: 40px 32px; text-align: center;
+    border-right: 1px solid var(--border);
+    display: flex; flex-direction: column; align-items: center; gap: 14px; justify-content: center;
+  }
+  .avatar {
+    width: 96px; height: 96px; border-radius: 50%;
+    background: var(--accent);
+    display: grid; place-items: center;
+    font-weight: 800; font-size: 32px; color: var(--accent-ink);
+    letter-spacing: 1px;
+  }
+  .console-side .cn-name { font-size: 22px; font-weight: 700; letter-spacing: 6px; }
+  .console-side .en-name { font-family: var(--mono); font-size: 12px; letter-spacing: 3px; color: var(--accent); text-transform: uppercase; }
+  .console-side .role-line { font-size: 13px; color: var(--text-2); }
+  .console-main { padding: 40px 44px; }
+  .console-main .kicker { font-family: var(--mono); font-size: 11px; letter-spacing: 3px; color: var(--text-3); text-transform: uppercase; margin-bottom: 22px; }
+  .info-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 1px; background: var(--border); border-radius: var(--radius-md); overflow: hidden; }
+  .info-cell { background: var(--surface-2); padding: 20px 24px; }
+  .info-cell .k { font-size: 12px; color: var(--text-3); margin-bottom: 6px; }
+  .info-cell .v { font-size: 16px; font-weight: 600; }
+  .info-cell .v .lite { color: var(--text-2); font-weight: 400; font-size: 13.5px; }
+
+  /* ===== 四列卖点 ===== */
+  .pillars { padding: 72px 0 20px; }
+  .pillars-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 32px; }
+  .pillar h3 { font-size: 19px; font-weight: 700; margin-bottom: 8px; }
+  .pillar h3 .num { color: var(--accent); }
+  .pillar p { font-size: 13.5px; color: var(--text-2); line-height: 1.65; }
+
+  /* ===== SECTION 通用 ===== */
+  section.block { padding: 96px 0 20px; }
+  .sec-head { margin-bottom: 52px; }
+  .sec-tag {
+    font-family: var(--mono); font-size: 12px; letter-spacing: 4px;
+    color: var(--accent); text-transform: uppercase; margin-bottom: 14px;
+  }
+  .sec-title { font-size: clamp(30px, 4vw, 44px); font-weight: 700; letter-spacing: -.01em; line-height: 1.15; }
+  .sec-desc { margin-top: 14px; color: var(--text-2); font-size: 15px; max-width: 640px; }
+
+  /* ===== 01 工作履历 ===== */
+  .timeline { position: relative; display: flex; flex-direction: column; gap: 18px; }
+  .job {
+    display: grid; grid-template-columns: 168px 1fr; gap: 28px;
+    background: var(--surface-2);
+    border: 1px solid var(--border);
+    border-radius: var(--radius-md);
+    padding: 28px 32px;
+    transition: border-color .25s, transform .25s;
+  }
+  .job:hover { border-color: rgba(180,242,19,.35); transform: translateX(4px); }
+  .job .when { font-family: var(--mono); font-size: 13px; color: var(--accent); letter-spacing: 1px; padding-top: 4px; }
+  .job .when .co-type { display: block; margin-top: 10px; font-size: 11px; color: var(--text-3); font-family: var(--font); letter-spacing: 0; }
+  .job h3 { font-size: 20px; font-weight: 700; }
+  .job h3 .co { color: var(--text-2); font-weight: 500; }
+  .job .role-chip {
+    display: inline-block; margin-top: 8px;
+    font-size: 12px; font-weight: 600; color: var(--accent-ink);
+    background: var(--accent); border-radius: var(--radius-pill); padding: 4px 12px;
+  }
+  .job ul { margin: 14px 0 0 0; list-style: none; display: flex; flex-direction: column; gap: 7px; }
+  .job ul li { font-size: 14px; color: var(--text-2); line-height: 1.65; padding-left: 18px; position: relative; }
+  .job ul li::before { content: ""; position: absolute; left: 0; top: 10px; width: 6px; height: 6px; border-radius: 2px; background: var(--accent); opacity: .8; }
+
+  /* 汽车之家服务品牌矩阵 */
+  .brand-matrix {
+    margin-top: 16px; padding: 16px 18px;
+    background: #0F0F0F; border: 1px solid var(--border);
+    border-radius: 10px;
+    display: flex; flex-direction: column; gap: 10px;
+  }
+  .brand-matrix .bm-title {
+    font-family: var(--mono); font-size: 10px; letter-spacing: 2.5px;
+    color: var(--text-3); text-transform: uppercase; margin-bottom: 2px;
+  }
+  .brand-cat { display: flex; align-items: baseline; gap: 12px; flex-wrap: wrap; }
+  .brand-cat .cat-label {
+    flex: 0 0 auto;
+    font-size: 12px; font-weight: 700; color: var(--accent-ink);
+    background: var(--accent); border-radius: var(--radius-pill);
+    padding: 3px 12px; letter-spacing: .5px;
+  }
+  .brand-cat .cat-tags { font-size: 13.5px; color: var(--text); font-weight: 500; }
+  .brand-cat .cat-tags .sep { color: var(--text-3); margin: 0 6px; font-weight: 400; }
+
+  /* ===== 02 作品展示 ===== */
+  .works-note {
+    display: inline-flex; align-items: center; gap: 10px;
+    font-size: 13px; color: var(--accent);
+    border: 1px dashed rgba(180,242,19,.5);
+    border-radius: var(--radius-pill); padding: 8px 18px;
+    margin-bottom: 34px;
+  }
+  .works-note .pulse { width: 8px; height: 8px; border-radius: 50%; background: var(--accent); animation: pulse 1.6s infinite; }
+  @keyframes pulse { 0%,100% { opacity: 1; transform: scale(1);} 50% { opacity: .35; transform: scale(.8);} }
+  .works-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 18px; }
+  /* 横屏案例卡：适配 16:9 PDF 封面，左侧文字面板 + 右侧封面露出 */
+  .work-card {
+    position: relative;
+    aspect-ratio: 16 / 10;
+    border-radius: var(--radius-md);
+    overflow: hidden;
+    border: 1px solid var(--border);
+    display: block;
+    background-size: cover;
+    background-position: center;
+    transition: transform .3s, border-color .3s, box-shadow .3s;
+  }
+  .work-card:hover { transform: translateY(-5px); border-color: rgba(180,242,19,.6); box-shadow: 0 18px 44px rgba(0,0,0,.55); }
+  .work-card .ov {
+    position: absolute; inset: 0;
+    background: linear-gradient(90deg, rgba(10,10,10,.97) 0%, rgba(10,10,10,.9) 44%, rgba(10,10,10,.42) 72%, rgba(10,10,10,.07) 100%);
+  }
+  .work-card .num {
+    position: absolute; right: 22px; bottom: 2px; z-index: 1;
+    font-size: 78px; font-weight: 800; line-height: 1;
+    color: rgba(180,242,19,.16); letter-spacing: -.02em;
+  }
+  .work-card .panel {
+    position: absolute; left: 0; top: 0; bottom: 0; z-index: 2;
+    width: 58%; max-width: 360px;
+    padding: 22px 24px;
+    display: flex; flex-direction: column; justify-content: center; gap: 7px;
+  }
+  .work-card .cat {
+    align-self: flex-start;
+    font-family: var(--mono); font-size: 10px; letter-spacing: 1.5px;
+    color: var(--accent); text-transform: uppercase;
+    background: rgba(180,242,19,.12); border: 1px solid rgba(180,242,19,.4);
+    padding: 5px 11px; border-radius: var(--radius-pill); white-space: nowrap;
+  }
+  .work-card .meta { font-family: var(--mono); font-size: 10.5px; color: var(--text-3); letter-spacing: .5px; }
+  .work-card h3 { font-size: 17px; font-weight: 700; line-height: 1.32; color: var(--text); }
+  .work-card .desc { font-size: 12.5px; color: #C5C5C0; line-height: 1.55; }
+  .work-card .link { margin-top: 5px; font-size: 12px; font-weight: 700; color: var(--accent); display: inline-flex; align-items: center; gap: 5px; }
+  .work-card:hover .link { text-decoration: underline; }
+  /* 更多案例横幅 */
+  .works-more {
+    margin-top: 18px;
+    border: 1.5px dashed #333;
+    border-radius: var(--radius-md);
+    background: var(--surface-2);
+    padding: 22px 28px;
+    display: flex; align-items: center; justify-content: center; gap: 14px;
+    transition: border-color .3s, background .3s;
+  }
+  .works-more:hover { border-color: rgba(180,242,19,.5); background: #171710; }
+  .works-more .plus { font-size: 22px; font-weight: 800; color: var(--accent); }
+  .works-more .mt-kicker { font-family: var(--mono); font-size: 11px; letter-spacing: 2px; color: var(--accent); text-transform: uppercase; }
+  .works-more .mt-text { font-size: 13px; color: var(--text-2); }
+  .works-footnote { margin-top: 20px; font-size: 13px; color: var(--text-3); }
+  .works-footnote b { color: var(--text-2); font-weight: 500; }
+
+  /* ===== 03 兴趣扩展 ===== */
+  .stats-band {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius-lg);
+    padding: 44px 44px 36px;
+    margin-bottom: 44px;
+  }
+  .stats-kicker { display: flex; align-items: center; gap: 12px; margin-bottom: 30px; }
+  .stats-kicker .badge {
+    font-size: 12px; font-weight: 700; color: var(--accent-ink);
+    background: var(--accent); border-radius: var(--radius-pill); padding: 5px 14px;
+  }
+  .stats-kicker .t { font-size: 16px; font-weight: 600; }
+  .stats-row { display: grid; grid-template-columns: repeat(3, 1fr); gap: 32px; }
+  .stat .num { font-size: clamp(38px, 4.6vw, 56px); font-weight: 800; letter-spacing: -.02em; color: var(--text); line-height: 1.1; }
+  .stat .num em { font-style: normal; color: var(--accent); }
+  .stat .lbl { margin-top: 8px; font-size: 13px; color: var(--text-2); }
+  .hobby-row { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
+  .hobby {
+    background: var(--surface-2); border: 1px solid var(--border);
+    border-radius: var(--radius-md); padding: 26px 28px;
+    display: flex; flex-direction: column; gap: 6px;
+    transition: border-color .25s;
+  }
+  .hobby:hover { border-color: rgba(180,242,19,.35); }
+  .hobby .icon { font-size: 22px; margin-bottom: 6px; }
+  .hobby h4 { font-size: 16px; font-weight: 700; }
+  .hobby p { font-size: 13px; color: var(--text-2); }
+
+  /* ===== 04 教育背景与技能 ===== */
+  .edu-grid { display: grid; grid-template-columns: 1.2fr 1fr; gap: 20px; align-items: start; }
+  .edu-card, .skill-card {
+    background: var(--surface-2); border: 1px solid var(--border);
+    border-radius: var(--radius-md); padding: 32px 34px;
+  }
+  .edu-card .school { font-size: 21px; font-weight: 700; }
+  .edu-card .major { margin-top: 6px; font-size: 14px; color: var(--text-2); }
+  .edu-card .years { font-family: var(--mono); font-size: 13px; color: var(--accent); margin-bottom: 16px; letter-spacing: 1px; }
+  .edu-card .school-line { display: flex; align-items: baseline; gap: 14px; margin-bottom: 4px; flex-wrap: wrap; }
+  .honors { margin-top: 22px; display: flex; flex-direction: column; gap: 12px; }
+  .honor { display: flex; gap: 12px; align-items: flex-start; }
+  .honor .star { color: var(--accent); font-size: 13px; line-height: 1.7; }
+  .honor p { font-size: 13.5px; color: var(--text-2); line-height: 1.6; }
+  .honor p b { color: var(--text); font-weight: 600; }
+  .skill-card h4, .edu-card h4 { font-size: 15px; font-weight: 700; margin-bottom: 18px; }
+  .skill-card h4 span, .edu-card .h4-sub { font-family: var(--mono); font-size: 10px; letter-spacing: 3px; color: var(--text-3); text-transform: uppercase; margin-left: 8px; font-weight: 500; }
+  .tags { display: flex; flex-wrap: wrap; gap: 10px; }
+  .tag {
+    font-size: 13.5px; color: var(--text);
+    background: #222; border: 1px solid var(--border);
+    border-radius: var(--radius-pill); padding: 8px 18px;
+    transition: border-color .2s, color .2s;
+  }
+  .tag:hover { border-color: var(--accent); color: var(--accent); }
+  .tag.hot { background: var(--accent); color: var(--accent-ink); border-color: var(--accent); font-weight: 600; }
+  .eval { margin-top: 26px; padding-top: 24px; border-top: 1px solid var(--border); }
+  .eval h5 { font-size: 13px; color: var(--text-3); font-weight: 600; letter-spacing: 2px; margin-bottom: 10px; }
+  .eval p { font-size: 13.5px; color: var(--text-2); line-height: 1.8; }
+
+  /* ===== CONTACT / FOOTER ===== */
+  .contact { padding: 110px 0 90px; text-align: center; }
+  .contact .big {
+    font-size: clamp(34px, 5.4vw, 62px); font-weight: 700; letter-spacing: -.01em; line-height: 1.15;
+    margin-bottom: 18px;
+  }
+  .contact .big .accent { color: var(--accent); }
+  .contact p { color: var(--text-2); font-size: 15px; margin-bottom: 34px; }
+  .contact-chips { display: flex; justify-content: center; gap: 12px; flex-wrap: wrap; }
+  .chip {
+    display: inline-flex; align-items: center; gap: 8px;
+    font-size: 13.5px; color: var(--text);
+    background: var(--surface); border: 1px solid var(--border);
+    border-radius: var(--radius-pill); padding: 11px 20px;
+  }
+  .chip .c-dot { width: 7px; height: 7px; border-radius: 50%; background: var(--accent); }
+  .footer { border-top: 1px solid var(--border); }
+  .footer-inner {
+    display: flex; align-items: center; justify-content: space-between;
+    padding: 26px 0; flex-wrap: wrap; gap: 12px;
+  }
+  .footer .brand { font-weight: 700; font-size: 14px; letter-spacing: 3px; }
+  .footer .brand span { color: var(--accent); }
+  .footer .copy { font-size: 12px; color: var(--text-3); }
+
+  /* ===== Reveal 动效（渐进增强：仅在 JS 可用时启用隐藏态）===== */
+  html.js .reveal { opacity: 0; transform: translateY(26px); transition: opacity .7s ease, transform .7s ease; }
+  html.js .reveal.in { opacity: 1; transform: none; }
+  html.no-anim { scroll-behavior: auto; }
+  html.no-anim .reveal { opacity: 1 !important; transform: none !important; transition: none !important; }
+  @media print {
+    /* 打印/导出 PDF：切换为浅色主题，省墨且清晰 */
+    :root {
+      --bg: #FFFFFF;
+      --surface: #F6F6F4;
+      --surface-2: #FAFAF8;
+      --border: #DEDEDA;
+      --text: #141414;
+      --text-2: #3C3C3C;
+      --text-3: #6A6A6A;
+      --accent: #5E9C00;
+      --accent-ink: #FFFFFF;
+    }
+    body { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+    .nav-wrap, .works-note .pulse { display: none !important; }
+    .reveal { opacity: 1 !important; transform: none !important; }
+    .job, .hobby, .edu-card, .skill-card, .console, .work-card, .works-more, .stats-band, .pillar { break-inside: avoid; page-break-inside: avoid; }
+    section.block { padding: 48px 0 8px; }
+    .hero { padding-top: 24px; }
+    .contact { padding: 60px 0 40px; }
+    .work-slot { border-style: solid; }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    html { scroll-behavior: auto; }
+    html.js .reveal { opacity: 1; transform: none; transition: none; }
+    .works-note .pulse { animation: none; }
+  }
+
+  /* ===== 响应式 ===== */
+  @media (max-width: 960px) {
+    .console-body { grid-template-columns: 1fr; }
+    .console-side { border-right: none; border-bottom: 1px solid var(--border); padding: 32px 24px; }
+    .pillars-grid { grid-template-columns: repeat(2, 1fr); }
+    .works-grid { grid-template-columns: repeat(2, 1fr); }
+    .job { grid-template-columns: 1fr; gap: 10px; padding: 24px; }
+    .job .when { padding-top: 0; }
+    .edu-grid { grid-template-columns: 1fr; }
+  }
+  @media (max-width: 640px) {
+    .nav-links { display: none; }
+    .hero { padding-top: calc(var(--nav-h) + 70px); }
+    .pillars-grid { grid-template-columns: 1fr; gap: 24px; }
+    .works-grid { grid-template-columns: 1fr; }
+    .stats-row { grid-template-columns: 1fr; gap: 24px; }
+    .hobby-row { grid-template-columns: 1fr; }
+    .info-grid { grid-template-columns: 1fr; }
+    .console-main { padding: 28px 24px; }
+    .stats-band { padding: 30px 24px 26px; }
+    section.block { padding: 72px 0 10px; }
+  }
+</style>
+</head>
+<body>
+<a class="skip-link" href="#main">跳转到主要内容</a>
+
+<!-- ============ 导航 ============ -->
+<div class="nav-wrap">
+  <nav class="nav" aria-label="主导航">
+    <a class="nav-logo" href="#top" aria-label="返回顶部">
+      <span class="dot" aria-hidden="true">GP</span>
+      <span class="name">GONGPAN</span>
+      <span class="dash">—</span>
+    </a>
+    <div class="nav-links" role="list">
+      <a href="#experience">工作履历</a>
+      <a href="#works">作品展示</a>
+      <a href="#interests">兴趣扩展</a>
+      <a href="#education">教育与技能</a>
+    </div>
+    <a class="nav-cta" href="#contact">联系我</a>
+  </nav>
+</div>
+
+<main id="main">
+<span id="top"></span>
+
+<!-- ============ HERO / 基本信息 ============ -->
+<header class="hero">
+  <div class="wrap">
+    <p class="hero-tag">Ellen · 龚攀 · Resume 2026</p>
+    <h1>媒介策划人，<br>深耕汽车营销<span class="accent">十年</span>。</h1>
+    <p class="hero-sub">
+      从效果广告投放起步，十年间服务过奥迪、沃尔沃、领克、Jeep、玛莎拉蒂、长安福特等品牌。
+      擅长以数据分析驱动策略，把复杂的需求变成能落地的传播方案。
+    </p>
+    <div class="hero-btns">
+      <a class="btn btn-primary" href="#works">查看作品</a>
+      <a class="btn btn-ghost" href="#contact">联系我</a>
+    </div>
+    <p class="hero-fine">
+      求职意向：<b>媒介 / 策划 / 公关传播 / 运营</b> · 期望年薪：税后 <b>30w–40w</b><br>
+      现居上海普陀区 · 江西南昌人 &nbsp;|&nbsp; 137-0196-7521 &nbsp;|&nbsp; 609243145@qq.com
+    </p>
+
+    <!-- 档案面板 -->
+    <div class="console reveal" role="region" aria-label="基本信息面板">
+      <div class="console-bar">
+        <div class="console-dots" aria-hidden="true"><span></span><span></span><span></span></div>
+        <div class="console-tabs" aria-hidden="true">
+          <span class="on">基本信息</span><span>履历</span><span>作品</span><span>技能</span>
+        </div>
+      </div>
+      <div class="console-body">
+        <div class="console-side">
+          <div class="avatar" aria-hidden="true">GP</div>
+          <div class="cn-name">龚 攀</div>
+          <div class="en-name">Ellen · Gongpan</div>
+          <div class="role-line">媒介策划 / 公关传播 / 运营</div>
+        </div>
+        <div class="console-main">
+          <p class="kicker">01 — 基本信息 · Profile</p>
+          <div class="info-grid">
+            <div class="info-cell"><p class="k">工作年限</p><p class="v">10 年 <span class="lite">广告行业全程经验</span></p></div>
+            <div class="info-cell"><p class="k">出生</p><p class="v">90 年 · 双鱼座 <span class="lite">168cm</span></p></div>
+            <div class="info-cell"><p class="k">学历专业</p><p class="v">广告学 本科 <span class="lite">江西师范大学</span></p></div>
+            <div class="info-cell"><p class="k">坐标</p><p class="v">上海 · 普陀区 <span class="lite">江西南昌人</span></p></div>
+            <div class="info-cell"><p class="k">电话</p><p class="v">137-0196-7521</p></div>
+            <div class="info-cell"><p class="k">邮箱</p><p class="v">609243145@qq.com</p></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</header>
+
+<!-- 四列卖点 -->
+<div class="pillars wrap reveal">
+  <div class="pillars-grid">
+    <div class="pillar"><h3><span class="num">10 年</span> 深耕</h3><p>从投放执行到策略策划，媒介全链路经验，无断档。</p></div>
+    <div class="pillar"><h3><span class="num">6+</span> 汽车品牌</h3><p>奥迪 / 沃尔沃 / 领克 / Jeep / 玛莎拉蒂 / 长安福特等。</p></div>
+    <div class="pillar"><h3><span class="num">数据</span> 驱动</h3><p>市场趋势、用户画像、竞品舆情分析，先找课题再给方案。</p></div>
+    <div class="pillar"><h3>抖音 <span class="num">13万+</span> 获赞</h3><p>内容运营同样在行，单篇最高播放 22.8万+。</p></div>
+  </div>
+</div>
+
+<!-- ============ 01 工作履历 ============ -->
+<section class="block" id="experience">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <p class="sec-tag">01 — Work Experience</p>
+      <h2 class="sec-title">工作履历</h2>
+      <p class="sec-desc">十年，六段经历。从效果广告的一线执行，到媒介策略与整合传播方案，一路做深汽车行业。</p>
+    </div>
+    <div class="timeline">
+      <article class="job reveal">
+        <p class="when">2018 — 至今<span class="co-type">汽车媒体平台</span></p>
+        <div>
+          <h3>汽车之家 <span class="co">· Autohome</span></h3>
+          <span class="role-chip">高级策划专员</span>
+          <ul>
+            <li>为新能源、合资、豪华三大阵营多个汽车品牌提供媒体营销方案，覆盖新车上市、年度沟通、高层沟通与常规推广。</li>
+            <li>通过市场趋势、用户分析、竞争环境与竞品案例的数据分析，结合购买因素、产品力、舆情与痛点挖掘，提出目标课题与对应解决方案。</li>
+          </ul>
+          <div class="brand-matrix" aria-label="服务品牌矩阵">
+            <p class="bm-title">服务品牌 · Served Brands</p>
+            <div class="brand-cat">
+              <span class="cat-label">新能源</span>
+              <span class="cat-tags">零跑<span class="sep">·</span>AUDI<span class="sep">·</span>神行者<span class="sep">·</span>特斯拉</span>
+            </div>
+            <div class="brand-cat">
+              <span class="cat-label">合资</span>
+              <span class="cat-tags">起亚<span class="sep">·</span>Jeep<span class="sep">·</span>东风本田</span>
+            </div>
+            <div class="brand-cat">
+              <span class="cat-label">豪华</span>
+              <span class="cat-tags">上汽奥迪<span class="sep">·</span>沃尔沃<span class="sep">·</span>路特斯</span>
+            </div>
+          </div>
+        </div>
+      </article>
+      <article class="job reveal">
+        <p class="when">2018<span class="co-type">广告代理 · 上海</span></p>
+        <div>
+          <h3>三人行广告 <span class="co">上海分公司</span></h3>
+          <span class="role-chip">策划经理</span>
+          <ul>
+            <li>带领团队对接长安福特锐界车型媒介投放：链接客户与媒体，下达媒介方案 Brief，与客户及媒介策略公司共同筛选投放媒体。</li>
+            <li>负责特殊项目结案报告与日常项目执行的沟通管理。</li>
+          </ul>
+        </div>
+      </article>
+      <article class="job reveal">
+        <p class="when">2017 — 2018<span class="co-type">国际 4A · 电通集团</span></p>
+        <div>
+          <h3>电通数码广告 <span class="co">上海分公司</span></h3>
+          <span class="role-chip">高级客户经理</span>
+          <ul>
+            <li>对接领克汽车媒介策略：配合年度 / 季度 / 独立项目方案调整项目执行方案。</li>
+            <li>媒介项目评估：影视综艺植入、场馆冠名、线下活动、项目合作等。</li>
+            <li>日常客户需求沟通与公司对接执行，全媒体（传统 &amp; Digital）对接。</li>
+          </ul>
+        </div>
+      </article>
+      <article class="job reveal">
+        <p class="when">2015 — 2016<span class="co-type">广告代理 · 上海</span></p>
+        <div>
+          <h3>上海激创广告</h3>
+          <span class="role-chip">客户经理</span>
+          <ul>
+            <li>带领团队对接 Jeep 大切诺基广告活动的策划方案与执行落地。</li>
+            <li>Brief 媒介排期、跟进投放执行、解答客户日常投放疑问；检查数据日报周报，完成常规数据分析与项目结案。</li>
+          </ul>
+        </div>
+      </article>
+      <article class="job reveal">
+        <p class="when">2014 — 2015<span class="co-type">国际媒介代理</span></p>
+        <div>
+          <h3>安捷达上海顾问 <span class="co">ECI</span></h3>
+          <span class="role-chip">媒介专员</span>
+          <ul>
+            <li>协助观致 / 玛莎拉蒂互联网广告投放方案。</li>
+            <li>媒体 Brief、媒介排期制作与点位上线发布。</li>
+            <li>媒体评估报告、竞品分析报告及结案报告。</li>
+          </ul>
+        </div>
+      </article>
+      <article class="job reveal">
+        <p class="when">2012 — 2014<span class="co-type">效果广告 / Ad Network</span></p>
+        <div>
+          <h3>爱德威上海广告 <span class="co">/ 传漾广告</span></h3>
+          <span class="role-chip">项目执行</span>
+          <ul>
+            <li>深入理解效果广告的投放机制。</li>
+            <li>积累互联网广告后台数据分析与广告投放流程等项目执行经验，完成职业生涯的起点训练。</li>
+          </ul>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 02 作品展示 ============ -->
+<section class="block" id="works">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <p class="sec-tag">02 — Portfolio</p>
+      <h2 class="sec-title">作品展示</h2>
+      <p class="sec-desc">营销方案与策划案例精选——从潜客转化作战到现象级智驾事件营销。点击卡片可查看完整方案 PDF。</p>
+    </div>
+    <p class="works-note reveal"><span class="pulse" aria-hidden="true"></span>精选案例 · 4 套完整方案可在线查看</p>
+    <div class="works-grid reveal">
+      <a class="work-card" href="works/case-01-dazhong.pdf" target="_blank" rel="noopener"
+         style="background-image:url('works/cover-01.jpg')" aria-label="大众潜客拦截与转化作战方案 PDF">
+        <span class="ov" aria-hidden="true"></span>
+        <span class="num" aria-hidden="true">01</span>
+        <span class="panel">
+          <span class="cat">潜客转化 · 作战方案</span>
+          <span class="meta">大众 × 沃尔沃 · 26 页</span>
+          <h3>大众潜客拦截与转化作战方案</h3>
+          <span class="desc">中高端潜客触达 + 5 年以上置换人群激活，双线拦截转化链路。</span>
+          <span class="link">查看完整方案 →</span>
+        </span>
+      </a>
+      <a class="work-card" href="works/case-02-jeep.pdf" target="_blank" rel="noopener"
+         style="background-image:url('works/cover-02.jpg')" aria-label="Jeep新能源新车营销探讨 PDF">
+        <span class="ov" aria-hidden="true"></span>
+        <span class="num" aria-hidden="true">02</span>
+        <span class="panel">
+          <span class="cat">数据洞察 · 新车营销</span>
+          <span class="meta">Jeep · 21 页</span>
+          <h3>Jeep 新能源新车营销探讨</h3>
+          <span class="desc">方盒子市场的挑战与机遇，数据洞察驱动的合作共生方案。</span>
+          <span class="link">查看完整方案 →</span>
+        </span>
+      </a>
+      <a class="work-card" href="works/case-03-xingtu.pdf" target="_blank" rel="noopener"
+         style="background-image:url('works/cover-03.jpg')" aria-label="星途EX7致盲级黑夜智驾极限挑战 PDF">
+        <span class="ov" aria-hidden="true"></span>
+        <span class="num" aria-hidden="true">03</span>
+        <span class="panel">
+          <span class="cat">创意策划 · 事件营销</span>
+          <span class="meta">星途 × 汽车之家 · 6 页</span>
+          <h3>星途 EX7 致盲级黑夜智驾极限挑战</h3>
+          <span class="desc">国道 318 百公里高原夜路智驾测试——"人类不敢开，EX7 智能开"。</span>
+          <span class="link">查看完整方案 →</span>
+        </span>
+      </a>
+      <a class="work-card" href="works/case-04-lingke.pdf" target="_blank" rel="noopener"
+         style="background-image:url('works/cover-04.jpg')" aria-label="2024领克汽车年度沟通 PDF">
+        <span class="ov" aria-hidden="true"></span>
+        <span class="num" aria-hidden="true">04</span>
+        <span class="panel">
+          <span class="cat">年度策略 · 全案沟通</span>
+          <span class="meta">领克 · 52 页</span>
+          <h3>2024 领克汽车年度沟通</h3>
+          <span class="desc">年度营销课题拆解，燃油与新能源双线营销建议。</span>
+          <span class="link">查看完整方案 →</span>
+        </span>
+      </a>
+    </div>
+    <div class="works-more reveal">
+      <span class="plus" aria-hidden="true">+</span>
+      <span class="mt-kicker">More Works</span>
+      <span class="mt-text">更多案例整理中 · 将 PPT/PDF 方案发我即可追加卡片</span>
+    </div>
+    <p class="works-footnote reveal">以上方案均可点击查看完整 PDF；<b>更多案例持续扩充中</b>。</p>
+  </div>
+</section>
+
+<!-- ============ 03 兴趣扩展 ============ -->
+<section class="block" id="interests">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <p class="sec-tag">03 — Beyond Work</p>
+      <h2 class="sec-title">兴趣扩展</h2>
+      <p class="sec-desc">工作之外，也是一名内容创作者——在抖音持续运营内容，用数据验证每一条视频。</p>
+    </div>
+
+    <div class="stats-band reveal">
+      <div class="stats-kicker">
+        <span class="badge">抖音 · 内容运营</span>
+        <span class="t">用做方案的思路做内容，每一条都有数据复盘</span>
+      </div>
+      <div class="stats-row">
+        <div class="stat"><p class="num"><em>13</em>万+</p><p class="lbl">累计获赞</p></div>
+        <div class="stat"><p class="num"><em>22.8</em>万+</p><p class="lbl">单篇最高播放</p></div>
+        <div class="stat"><p class="num"><em>8300</em>+</p><p class="lbl">单篇最高点赞</p></div>
+      </div>
+    </div>
+
+    <div class="hobby-row reveal">
+      <div class="hobby"><span class="icon" aria-hidden="true">🏃</span><h4>运动类</h4><p>跑步 · 健身，保持体能与节奏感。</p></div>
+      <div class="hobby"><span class="icon" aria-hidden="true">🎬</span><h4>纪录片</h4><p>历史 · 探索类，保持好奇与视野。</p></div>
+      <div class="hobby"><span class="icon" aria-hidden="true">🎧</span><h4>娱乐</h4><p>B站 · 音乐，内容触感的日常训练。</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 04 教育背景与个人技能 ============ -->
+<section class="block" id="education">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <p class="sec-tag">04 — Education &amp; Skills</p>
+      <h2 class="sec-title">教育背景与个人技能</h2>
+    </div>
+    <div class="edu-grid">
+      <div class="edu-card reveal">
+        <p class="years">2008 — 2012</p>
+        <div class="school-line">
+          <h3 class="school">江西师范大学</h3>
+          <span class="h4-sub">传播学院 · 广告策划 · 本科</span>
+        </div>
+        <p class="major">科班广告学出身，创意与策略双修。</p>
+        <div class="honors">
+          <div class="honor"><span class="star" aria-hidden="true">★</span><p><b>2011 · 第九届学院奖</b> 网络类铜奖</p></div>
+          <div class="honor"><span class="star" aria-hidden="true">★</span><p><b>2010 — 2012</b> 广告社团副理事长 · 校艺术团副团长</p></div>
+          <div class="honor"><span class="star" aria-hidden="true">★</span><p><b>2009 — 2011</b> 一等奖学金 &amp; 优秀学生奖 &amp; 三好学生</p></div>
+        </div>
+      </div>
+      <div class="skill-card reveal">
+        <h4>个人技能<span>Skills</span></h4>
+        <div class="tags">
+          <span class="tag hot">媒介策略</span>
+          <span class="tag hot">方案策划</span>
+          <span class="tag hot">数据分析</span>
+          <span class="tag">Excel</span>
+          <span class="tag">PPT</span>
+          <span class="tag">Photoshop</span>
+          <span class="tag">英语六级</span>
+          <span class="tag">内容运营</span>
+        </div>
+        <div class="eval">
+          <h5>自我评价 · Self Review</h5>
+          <p>性格偏外向，致力于探究高效完成工作的方法；有持续的自我学习动力，积极参与各项培训活动；大概率能和团队友好协作——并且享受协作。</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 联系 ============ -->
+<section class="contact" id="contact">
+  <div class="wrap reveal">
+    <h2 class="big">有合适的机会？<br><span class="accent">聊聊吧。</span></h2>
+    <p>媒介 / 策划 / 公关传播 / 运营岗位均可，随时欢迎联系。</p>
+    <div class="contact-chips">
+      <a class="chip" href="tel:13701967521"><span class="c-dot" aria-hidden="true"></span>137-0196-7521</a>
+      <a class="chip" href="mailto:609243145@qq.com"><span class="c-dot" aria-hidden="true"></span>609243145@qq.com</a>
+      <span class="chip"><span class="c-dot" aria-hidden="true"></span>上海 · 普陀区</span>
+      <button class="chip" type="button" onclick="window.print()" title="打印或另存为 PDF"
+        style="cursor:pointer; font-family:inherit; font-size:13.5px;"
+        onmouseover="this.style.borderColor='#B4F213'" onmouseout="this.style.borderColor=''">
+        <span class="c-dot" aria-hidden="true"></span>导出 PDF 简历
+      </button>
+    </div>
+  </div>
+</section>
+</main>
+
+<!-- ============ 页脚 ============ -->
+<footer class="footer">
+  <div class="wrap footer-inner">
+    <p class="brand">ELLEN<span>·</span>GONGPAN</p>
+    <p class="copy">© 2026 龚攀 · 十年广告人 &nbsp;|&nbsp; 视觉风格灵感致敬 plastic.audio</p>
+  </div>
+</footer>
+
+<script>
+  // 渐进增强标记：JS 可用才启用渐显动画；?noanim 参数强制全部可见（用于打印/截图）
+  document.documentElement.classList.add('js');
+  if (location.search.indexOf('noanim') > -1) document.documentElement.classList.add('no-anim');
+
+  // 滚动进入视口时渐显（尊重系统减弱动效设置）
+  (function () {
+    var reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    var els = document.querySelectorAll('.reveal');
+    if (reduced || !('IntersectionObserver' in window)) {
+      els.forEach(function (el) { el.classList.add('in'); });
+      return;
+    }
+    var io = new IntersectionObserver(function (entries) {
+      entries.forEach(function (e) {
+        if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); }
+      });
+    }, { threshold: 0.12, rootMargin: '0px 0px -40px 0px' });
+    els.forEach(function (el) { io.observe(el); });
+  })();
+
+  // 导航高亮当前区块
+  (function () {
+    var links = document.querySelectorAll('.nav-links a');
+    var sections = ['experience', 'works', 'interests', 'education'].map(function (id) { return document.getElementById(id); });
+    if (!('IntersectionObserver' in window)) return;
+    var io = new IntersectionObserver(function (entries) {
+      entries.forEach(function (e) {
+        if (e.isIntersecting) {
+          links.forEach(function (a) { a.classList.toggle('active', a.getAttribute('href') === '#' + e.target.id); });
+        }
+      });
+    }, { rootMargin: '-30% 0px -60% 0px' });
+    sections.forEach(function (s) { if (s) io.observe(s); });
+  })();
+</script>
+</body>
+</html>
